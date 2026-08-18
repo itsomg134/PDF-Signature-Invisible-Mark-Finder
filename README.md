@@ -6,10 +6,6 @@ A tokenized, accessibility-first web tool for scanning PDF documents to detect d
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Made with Montserrat](https://img.shields.io/badge/font-Montserrat-0080ff)](https://fonts.google.com/specimen/Montserrat)
 
-##  Live Demo
-
-[View live demo](https://your-demo-link.com) *(replace with your deployment URL)*
-
 ##  Overview
 
 This tool provides a clean, documentation-site-style interface for PDF analysis. It simulates the detection of:
