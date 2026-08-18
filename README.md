@@ -194,12 +194,3 @@ Distributed under the MIT License. See `LICENSE` for more information.
 - Accessibility guidelines from [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - Font family [Montserrat](https://fonts.google.com/specimen/Montserrat) by Julieta Ulanovsky
 
-## Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - email@example.com
-
-Project Link: [https://github.com/yourusername/pdf-signature-finder](https://github.com/yourusername/pdf-signature-finder)
-
----
-
-**Built with ❤️ and semantic tokens**
